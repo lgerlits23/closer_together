@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ближе друг к другу</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Приветствие и цель игры -->
+        <div id="welcome">
+            <h1>Ближе друг к другу</h1>
+            <p>Эта игра поможет вам лучше узнать друг друга, укрепить отношения и весело провести время.</p>
+            <p>Цель: исследовать свои чувства, опыт, мечты и ценности через вопросы, стимулирующие откровенные разговоры.</p>
+            <p><strong>Инструкция:</strong> Выберите категорию, кликните на карточку и узнайте вопрос. Чередуйтесь: один задаёт, другой отвечает.</p>
+            <h2>Выберите категорию:</h2>
+            <div id="categories">
+                <button onclick="startGame('personality')">О личности</button>
+                <button onclick="startGame('emotions')">Об эмоциях и поведении</button>
+                <button onclick="startGame('relationships')">Об отношениях</button>
+                <button onclick="startGame('past')">Об опыте и прошлом</button>
+                <button onclick="startGame('dreams')">О мечтах и будущем</button>
+                <button onclick="startGame('dynamics')">Динамика отношений</button>
+                <button onclick="startGame('freedom')">Поддержка и свобода</button>
+                <button onclick="startGame('deep')">Глубинные темы</button>
+                <button onclick="startGame('honesty')">Откровения и искренность</button>
+            </div>
+        </div>
+
+        <!-- Игровое поле -->
+        <div id="game" class="hidden">
+            <h2 id="categoryTitle"></h2>
+            <div id="cards" class="cards-grid"></div>
+            <button onclick="resetGame()">Выбрать другую категорию</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
